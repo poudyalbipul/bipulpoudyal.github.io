@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bipul Poudyal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --cream: #fdf6ee;
+      --brown: #5c3d2e;
+      --amber: #c8873a;
+      --muted: #9b8878;
+      --border: #edd9c3;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+    }
+    .page {
+      max-width: 660px;
+      margin: 0 auto;
+      padding: 72px 32px 100px;
+    }
+    header { margin-bottom: 52px; animation: fadeUp 0.8s ease both; }
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 600;
+      margin-bottom: 24px;
+      line-height: 1.2;
+    }
+    p { font-size: 1rem; line-height: 1.85; color: #7a5e50; }
+    p + p { margin-top: 16px; }
+    a { color: var(--amber); text-decoration: none; border-bottom: 1px solid var(--border); transition: border-color 0.2s; }
+    a:hover { border-color: var(--amber); }
+    .divider { width: 40px; height: 2px; background: var(--amber); opacity: 0.5; margin: 32px 0; border-radius: 2px; }
+    section { margin-bottom: 44px; animation: fadeUp 0.8s ease both; }
+    section:nth-child(2) { animation-delay: 0.1s; }
+    section:nth-child(3) { animation-delay: 0.15s; }
+    section:nth-child(4) { animation-delay: 0.2s; }
+    .label {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--amber);
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+    ul {
+      margin-top: 12px;
+      padding-left: 0;
+      list-style: none;
+    }
+    ul li {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: #7a5e50;
+      padding-left: 1.2em;
+      position: relative;
+    }
+    ul li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--amber);
+      opacity: 0.7;
+    }
+    ul li + li { margin-top: 6px; }
+    nav {
+      position: fixed;
+      top: 28px;
+      right: 36px;
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      z-index: 10;
+    }
+    nav a {
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-bottom: 1px solid transparent;
+      letter-spacing: 0.04em;
+    }
+    nav a:hover { color: var(--brown); border-color: var(--border); }
+    @media (max-width: 600px) {
+      nav { position: static; margin-top: 40px; justify-content: flex-start; }
+    }
+    footer {
+      margin-top: 80px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 500px) { .page { padding: 48px 20px 80px; } }
+  </style>
+</head>
+<body>
+<nav>
+    <a href="projects.html">Projects</a>
+    <a href="#">CV</a>
+    <a href="outside-research.html">Outside Research</a>
+    <a href="quotes.html">Quotes</a>
+  </nav>
+
+<div class="page">
+
+  <header>
+    <h1>Bipul Poudyal</h1>
+  </header>
+
+  <section>
+    <div class="label">Current Work</div>
+    <p>
+      I work in the landscape ecology group at the
+      <a href="https://nuw.rptu.de/ags/ag-landschaftsoekologie" target="_blank">University of Kaiserslautern-Landau</a>,
+      modeling ecological food web networks.
+    </p>
+    <ul>
+      <li>Ecological food web modeling</li>
+      <li>Stability and transient dynamics in complex systems</li>
+      <li>Network structure and interaction patterns</li>
+    </ul>
+  </section>
+
+  <div class="divider"></div>
+
+  <section>
+    <div class="label">Background</div>
+    <p>
+      I completed a BSc in Physics and Mathematics at
+      <a href="https://howard.edu" target="_blank">Howard University</a>,
+      and an MSc in Mathematical Physics at the
+      <a href="https://uni-tuebingen.de" target="_blank">University of Tübingen</a>,
+      where my thesis focused on modeling particle creation at spacetime singularities.
+    </p>
+  </section>
+
+  <footer>
+    Updated May 2026
+  </footer>
+
+</div>
+</body>
+</html>

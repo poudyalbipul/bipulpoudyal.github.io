@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Bipul Poudyal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --cream: #fdf6ee;
+      --brown: #5c3d2e;
+      --amber: #c8873a;
+      --muted: #9b8878;
+      --border: #edd9c3;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+    }
+    .page {
+      max-width: 660px;
+      margin: 0 auto;
+      padding: 72px 32px 100px;
+    }
+    header { margin-bottom: 60px; }
+    .back {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      margin-bottom: 32px;
+      border: none;
+    }
+    .back:hover { color: var(--brown); }
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 600;
+    }
+    .section { margin-bottom: 56px; }
+    .label {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--amber);
+      font-weight: 500;
+      margin-bottom: 28px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .item { margin-bottom: 36px; }
+    .item:last-child { margin-bottom: 0; }
+    .item-title {
+      font-family: 'Lora', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.5;
+      margin-bottom: 6px;
+      color: var(--brown);
+    }
+    .item-meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+    .item-link {
+      font-size: 0.82rem;
+      color: var(--amber);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+      transition: border-color 0.2s;
+    }
+    .item-link:hover { border-color: var(--amber); }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: #f5ede2;
+      border-radius: 4px;
+      padding: 2px 8px;
+      margin-left: 8px;
+      vertical-align: middle;
+      letter-spacing: 0.04em;
+    }
+    p { font-size: 1rem; line-height: 1.85; color: #7a5e50; }
+    a { color: var(--amber); text-decoration: none; border-bottom: 1px solid var(--border); transition: border-color 0.2s; }
+    a:hover { border-color: var(--amber); }
+    footer {
+      margin-top: 80px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (max-width: 500px) { .page { padding: 48px 20px 80px; } }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <a class="back" href="index.html">← back</a>
+    <h1>Projects</h1>
+  </header>
+
+  <div class="section">
+    <div class="label">Publications</div>
+
+    <div class="item">
+      <div class="item-title">How a Space-Time Singularity Helps Remove the Ultraviolet Divergence Problem</div>
+      <div class="item-meta">
+        J. Henheik, B. Poudyal, R. Tumulka<br>
+        <em>Advances in Theoretical and Mathematical Physics</em>
+      </div>
+      <a class="item-link" href="https://dx.doi.org/10.4310/ATMP.251120045919" target="_blank">doi:10.4310/ATMP.251120045919</a>
+    </div>
+
+    <div class="item">
+      <div class="item-title">Doping Limitations of Cubic Boron Nitride: Effects of Unintentional Defects on Shallow Doping</div>
+      <div class="item-meta">
+        T. Joshi, P. Kumar, B. Poudyal, S. P. Russell, P. Manchanda, P. Dev<br>
+        <em>Physical Review B</em> 105, 054101 (2022)
+      </div>
+      <a class="item-link" href="https://doi.org/10.1103/PhysRevB.105.054101" target="_blank">doi:10.1103/PhysRevB.105.054101</a>
+    </div>
+
+  </div>
+
+  <div class="section">
+    <div class="label">Code</div>
+
+    <div class="item">
+      <div class="item-title">Empirically Grounded Food Web Model</div>
+      <div class="item-meta">Ecological food web modeling with empirically grounded parameters.</div>
+      <a class="item-link" href="https://github.com/poudyalbipul/Empirically-grounded-foodweb-model" target="_blank">github.com/poudyalbipul</a>
+    </div>
+
+  </div>
+
+  <footer>
+    Updated May 2026
+  </footer>
+
+</div>
+</body>
+</html>

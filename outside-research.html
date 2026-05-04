@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Outside Research — Bipul Poudyal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --cream: #fdf6ee;
+      --brown: #5c3d2e;
+      --amber: #c8873a;
+      --muted: #9b8878;
+      --border: #edd9c3;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+    }
+    .page {
+      max-width: 660px;
+      margin: 0 auto;
+      padding: 72px 32px 100px;
+    }
+    header { margin-bottom: 60px; }
+    .back {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      margin-bottom: 32px;
+      border: none;
+    }
+    .back:hover { color: var(--brown); }
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .section { margin-bottom: 52px; }
+    .label {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--amber);
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+    p { font-size: 1rem; line-height: 1.85; color: #7a5e50; }
+    a { color: var(--amber); text-decoration: none; border-bottom: 1px solid var(--border); transition: border-color 0.2s; }
+    a:hover { border-color: var(--amber); }
+    footer {
+      margin-top: 80px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media (max-width: 500px) { .page { padding: 48px 20px 80px; } }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <a class="back" href="index.html">← back</a>
+    <h1>Outside Research</h1>
+  </header>
+
+  <div class="section">
+    <div class="label">Football</div>
+    <p>I play as a central midfielder for <a href="https://www.fv-queichheim.de" target="_blank">FV Queichheim 1920</a>.</p>
+  </div>
+
+  <div class="section">
+    <div class="label">Film</div>
+    <p>I track what I watch on <a href="https://letterboxd.com/Poudyal/" target="_blank">Letterboxd</a>.</p>
+  </div>
+
+  <div class="section">
+    <div class="label">Reading</div>
+    <p>A few <a href="quotes.html">quotes</a> from books that have stayed with me.</p>
+  </div>
+
+  <footer>
+    Updated May 2026
+  </footer>
+
+</div>
+</body>
+</html>
